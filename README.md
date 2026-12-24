@@ -12,6 +12,8 @@ Queues and Crowd Management explores service congestion using queueing models an
 
 ### Module 1 - Circular Random Walk
 
+[Project problem (PDF)](Mod1_Project_Problem.pdf)
+
 - [Mod1_Q1.m](Mod1_Q1.m)
 - [Mod1_Q2.m](Mod1_Q2.m)
 - [Mod1_Q3a_Q4a.m](Mod1_Q3a_Q4a.m)
@@ -20,12 +22,16 @@ Queues and Crowd Management explores service congestion using queueing models an
 
 ### Module 2 - Predicting Insurance Claim Aggregates
 
+[Project problem (PDF)](Mod2_Project_Problem.pdf) · [Beer probability problem (PDF)](Mod2_Project_Beer_Problem.pdf)
+
 - [Beer_Prob.m](Beer_Prob.m)
 - [Mod2_Q1.m](Mod2_Q1.m)
 - [Mod2_Q3_Q4.m](Mod2_Q3_Q4.m)
 - [Mod2_Q5.m](Mod2_Q5.m)
 
 ### Module 3 - Viterbi and Forward Algorithm
+
+[Project problem (PDF)](Mod3_Project_Problem.pdf)
 
 - [Finding_Q3a.m](Finding_Q3a.m)
 - [Forward_Algo.m](Forward_Algo.m)
@@ -34,6 +40,8 @@ Queues and Crowd Management explores service congestion using queueing models an
 - [Viterbi_Algo.m](Viterbi_Algo.m)
 
 ### Module 4 - Queues and Crowd Management
+
+[Project problem (PDF)](Mod4_Project_Problem.pdf)
 
 - [MM4_Simulink.m](MM4_Simulink.m)
 - [prob_dist.m](prob_dist.m)
