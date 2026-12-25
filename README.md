@@ -52,3 +52,7 @@ Queues and Crowd Management explores service congestion using queueing models an
 Open the repository folder in MATLAB and run a script or open a live script in the Live Editor. Files that start with a function definition are called with arguments from the Command Window or another script. Historical examples can depend on MATLAB release, imported workspace variables, or additional toolboxes.
 
 The SimEvents launchers require Simulink and SimEvents. Examples that use symbolic expressions or probability-distribution functions can also require Symbolic Math Toolbox or Statistics and Machine Learning Toolbox.
+
+## Related book contribution
+
+I contributed queueing theory research and examples to Dr. Amrik Sen’s [*Play of Chance and Purpose*](https://www.cambridge.org/highereducation/books/play-of-chance-and-purpose/00B2A3EDA421BB99AD063028BE16E5F7#overview), including work on crowd management at COVID test kiosks.
